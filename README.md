@@ -230,11 +230,11 @@ Algeria · Expected Graduation: July 2027
 
 ---
 
-## 🐍 Contribution Snake
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ouissal-Hadji/github-snake/main/dist/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ouissal-Hadji&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
