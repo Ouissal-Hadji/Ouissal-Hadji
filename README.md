@@ -20,7 +20,7 @@
 <a href="https://www.linkedin.com/in/ouissal-hadji-in/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:">
+<a href="mailto:hadji.wissal@univ-constantine2.dz">
 <img src="https://img.shields.io/badge/Contact-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -55,6 +55,8 @@ Currently exploring the intersection of Software Engineering and AI Engineering.
 ### 🌲 INKAD / IN9AD
 **AI-Powered Forest Fire Detection & Prediction**
 
+**[Repository](https://github.com/Ouissal-Hadji/forest-fire-project)** · **[Live Demo](https://in9ad.vercel.app)**
+
 A collaborative project developed with Hanine Boudour, focused on early forest-fire detection and fire-spread prediction to support environmental protection and emergency response in Algeria.
 
 **Highlights**
@@ -70,6 +72,8 @@ A collaborative project developed with Hanine Boudour, focused on early forest-f
 
 ### 🏆 DZAYAR
 **AI-Powered Algerian Tourism Experience**
+
+**[Repository](https://github.com/Ouissal-Hadji/DZAYER)** · **[Live Demo](https://dzayar.vercel.app)**
 
 An AI-assisted tourism concept designed to help users discover Algerian destinations, culture, and travel experiences.
 
@@ -112,6 +116,8 @@ A fitness application concept combining web development, AI integration, 3D visu
 ### 🚨 RESQ AI
 **Individual AI-Powered Emergency Assistance Project**
 
+**[Repository](https://github.com/Ouissal-Hadji/RESQ-AI)**
+
 An emergency assistance application designed to provide accessible guidance through an offline-capable, multilingual Progressive Web App.
 
 **Highlights**
@@ -125,6 +131,8 @@ An emergency assistance application designed to provide accessible guidance thro
 
 ### 🔍 SIFT / ThreatScan
 **Software Engineering & Security Analysis Project**
+
+**[Repository](https://github.com/Ouissal-Hadji/SIFT)**
 
 A collaborative JavaFX application developed as part of Software Engineering coursework.
 
@@ -208,7 +216,7 @@ Algeria · Expected Graduation: July 2027
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ouissal-Hadji&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ouissal-Hadji&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ouissal-Hadji&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
 
