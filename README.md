@@ -48,6 +48,8 @@ My interests include:
 
 Currently exploring the intersection of Software Engineering and AI Engineering.
 
+I'm also applying for a funded master's in Artificial Intelligence for 2027-2028.
+
 ---
 
 ## 🚀 Featured Projects
@@ -73,7 +75,7 @@ A collaborative project developed with Hanine Boudour, focused on early forest-f
 ### 🏆 DZAYAR
 **AI-Powered Algerian Tourism Experience**
 
-**[Repository](https://github.com/Ouissal-Hadji/DZAYER)** · **[Live Demo](https://dzayar.vercel.app)**
+**[Repository](https://github.com/Ouissal-Hadji/DZAYAR)** · **[Live Demo](https://dzayar.vercel.app)**
 
 An AI-assisted tourism concept designed to help users discover Algerian destinations, culture, and travel experiences.
 
@@ -81,8 +83,40 @@ An AI-assisted tourism concept designed to help users discover Algerian destinat
 
 ---
 
+### 🧾 Audita AI
+**Bilingual AI Financial Auditor for Algerian SCF Accounting**
+
+**[Repository](https://github.com/Ouissal-Hadji/Audita-AI)**
+
+A bilingual French/Arabic (full RTL) AI financial auditor built for Algerian SCF accounting. Gemini Vision OCR turns invoice images into double-entry SCF journal lines, deterministic TypeScript computes the financial ratios, and Neon PostgreSQL stores the data. The live app needs an account, so the repository is the reference.
+
+**Tech Stack:** Next.js · TypeScript · Gemini Vision · Neon PostgreSQL
+
+**Highlights**
+- Bilingual FR/AR interface with full RTL support.
+- Gemini Vision OCR from invoice images to double-entry SCF lines.
+- Deterministic TypeScript ratios instead of AI arithmetic.
+- Executive audit reports in the active language.
+
+---
+
+### 📊 GitSpectra
+**AI Developer Analytics over GitHub Activity**
+
+**[Repository](https://github.com/Ouissal-Hadji/GitSpectra)** · **[Live Demo](https://gitspectra.onrender.com)**
+
+An AI analytics platform that turns raw GitHub activity into developer insights, scores, and interactive visualizations.
+
+**Tech Stack:** React 19 · TypeScript · Express · Gemini API
+
+**Note:** the live demo runs on Render, so the first load can take a minute to wake up.
+
+---
+
 ### ❤️ KardiaX
 **Intelligent Health Monitoring Platform**
+
+**[Live Demo](https://kardiax.vercel.app)**
 
 A full-stack healthcare application designed around heart-health monitoring, health data management, and emergency assistance.
 
@@ -116,7 +150,7 @@ A fitness application concept combining web development, AI integration, 3D visu
 ### 🚨 RESQ AI
 **Individual AI-Powered Emergency Assistance Project**
 
-**[Repository](https://github.com/Ouissal-Hadji/RESQ-AI)**
+**[Repository](https://github.com/Ouissal-Hadji/RESQ-AI)** · **[Live Demo](https://resq-ai-help.vercel.app)**
 
 An emergency assistance application designed to provide accessible guidance through an offline-capable, multilingual Progressive Web App.
 
@@ -129,7 +163,7 @@ An emergency assistance application designed to provide accessible guidance thro
 
 ---
 
-### 🔍 SIFT / ThreatScan
+### 🔍 SIFT
 **Software Engineering & Security Analysis Project**
 
 **[Repository](https://github.com/Ouissal-Hadji/SIFT)**
