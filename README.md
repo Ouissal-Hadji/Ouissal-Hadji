@@ -86,9 +86,9 @@ An AI-assisted tourism concept designed to help users discover Algerian destinat
 ### 🧾 Audita AI
 **Bilingual AI Financial Auditor for Algerian SCF Accounting**
 
-**[Repository](https://github.com/Ouissal-Hadji/Audita-AI)**
+**[Repository](https://github.com/Ouissal-Hadji/Audita-AI)** · **[Live Demo](https://audita-ai-comptable.vercel.app/)**
 
-A bilingual French/Arabic (full RTL) AI financial auditor built for Algerian SCF accounting. Gemini Vision OCR turns invoice images into double-entry SCF journal lines, deterministic TypeScript computes the financial ratios, and Neon PostgreSQL stores the data. The live app needs an account, so the repository is the reference.
+A bilingual French/Arabic (full RTL) AI financial auditor built for Algerian SCF accounting. Gemini Vision OCR turns invoice images into double-entry SCF journal lines, deterministic TypeScript computes the financial ratios, and Neon PostgreSQL stores the data. The live app requires an account to access the dashboard; the repository is the reference.
 
 **Tech Stack:** Next.js · TypeScript · Gemini Vision · Neon PostgreSQL
 
